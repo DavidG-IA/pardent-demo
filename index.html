@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PARDENT | Consultorio Odontológico en Soacha</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#0061a5",
+              "inverse-on-surface": "#eff1f3",
+              "on-tertiary-container": "#242f3d",
+              "surface-dim": "#d8dadc",
+              "primary-container": "#0099ff",
+              "on-surface-variant": "#3f4753",
+              "error-container": "#ffdad6",
+              "on-surface": "#191c1e",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e0e3e5",
+              "on-tertiary-fixed-variant": "#3d4756",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#c9e6ff",
+              "primary-fixed": "#d2e4ff",
+              "on-error": "#ffffff",
+              "on-background": "#191c1e",
+              "secondary": "#006491",
+              "inverse-surface": "#2d3133",
+              "on-primary-container": "#002f54",
+              "surface-container-high": "#e6e8ea",
+              "tertiary-fixed": "#d8e3f6",
+              "on-secondary": "#ffffff",
+              "error": "#ba1a1a",
+              "outline-variant": "#bfc7d5",
+              "secondary-container": "#75c6fe",
+              "surface-container-highest": "#e0e3e5",
+              "on-tertiary-fixed": "#111c29",
+              "inverse-primary": "#9fcaff",
+              "primary": "#0061a5",
+              "tertiary": "#545f6f",
+              "tertiary-container": "#8b96a7",
+              "on-primary-fixed-variant": "#00497e",
+              "on-secondary-fixed-variant": "#004b6f",
+              "secondary-fixed-dim": "#8aceff",
+              "outline": "#707884",
+              "primary-fixed-dim": "#9fcaff",
+              "on-primary-fixed": "#001d36",
+              "tertiary-fixed-dim": "#bcc7d9",
+              "background": "#f7f9fb",
+              "on-primary": "#ffffff",
+              "on-secondary-container": "#005278",
+              "surface": "#f7f9fb",
+              "surface-bright": "#f7f9fb",
+              "on-secondary-fixed": "#001e2f",
+              "surface-container": "#eceef0",
+              "surface-container-low": "#f2f4f6"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .clinical-shadow {
+            shadow-color: rgba(0, 47, 84, 0.05);
+            box-shadow: 0 40px 60px -15px var(--tw-shadow-color);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-blue-900/5 shadow-2xl">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-blue-800 tracking-tighter font-headline">PARDENT</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors duration-300 font-headline" href="#services">Services</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors duration-300 font-headline" href="#about">About Us</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors duration-300 font-headline" href="#reviews">Reviews</a>
+</div>
+<a class="bg-primary text-on-primary px-6 py-3 rounded-xl font-bold font-headline scale-95 active:scale-90 transition-transform shadow-lg shadow-primary/20" href="#booking">
+                Book Appointment
+            </a>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 overflow-hidden min-h-screen flex items-center">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-sm font-bold mb-6 tracking-wide">EXCELENCIA DENTAL</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tight mb-8">
+                        Tu sonrisa en las mejores manos <span class="text-primary italic">profesionales</span> en Soacha.
+                    </h1>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+                        Atención odontológica integral con tecnología de punta y calidez humana. Transformamos vidas a través de la salud oral.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold font-headline flex items-center justify-center gap-2 hover:bg-primary-container transition-all clinical-shadow" href="#booking">
+                            Agendar cita <span class="material-symbols-outlined">calendar_today</span>
+</a>
+<a class="bg-surface-container-lowest border border-outline-variant/20 text-on-surface px-8 py-4 rounded-xl font-bold font-headline flex items-center justify-center gap-2 hover:bg-surface-container-low transition-all" href="https://wa.me/573000000000">
+                            Escribir por WhatsApp <span class="material-symbols-outlined">chat</span>
+</a>
+</div>
+</div>
+<div class="relative">
+<div class="rounded-xl overflow-hidden clinical-shadow rotate-3 scale-105">
+<img alt="Profesional de odontología atendiendo a un paciente" class="w-full h-[600px] object-cover" data-alt="Modern high-tech dental clinic interior with sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCloHFyAcXD0DhmQ43BLOmMH7yaGU8nN1sOF6-Vri8Y1tHfdlopP-n23yw_R_H34HyNsAK45GBPFQpGnJjkFWzcwZqX_OYvDGy42iPLtkDSKWmEZ5Raon5hpl5z7PIp2hMR0OY7goY6904zm_MLNMOVH_eSnap2jYdOQdYYuhB2l2x3NX-0kTQdXhXN9GUh1bmBK0CHS5WfmgDD75S6ua04wzzCkuzShuhw8zFj0QBfAWRYwMZf7iqouJC7DTFPoG39yhOWs540t7U"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-white/80 backdrop-blur-xl p-8 rounded-xl clinical-shadow border border-white/40 max-w-xs -rotate-3">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" data-weight="fill">verified</span>
+</div>
+<div>
+<p class="font-bold font-headline text-on-surface">+15 Años</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Experiencia</p>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant italic">"Atención impecable y resultados que superaron mis expectativas."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Grid Style) -->
+<section class="py-24 bg-surface-container-low" id="services">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-16">
+<h2 class="font-headline text-4xl font-extrabold text-on-surface mb-4">Nuestros Servicios</h2>
+<p class="text-on-surface-variant max-w-xl">Soluciones integrales diseñadas para cada necesidad clínica, utilizando materiales de la más alta calidad.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">cleaning_services</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4">Limpieza</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Profilaxis profunda para mantener tus encías sanas y aliento fresco.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">auto_fix_high</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4">Blanqueamiento</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Recupera la luminosidad de tus dientes con tecnología LED segura.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">grid_view</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4">Ortodoncia</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Alineación perfecta con brackets tradicionales o sistemas invisibles.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">face_6</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4">Diseño de sonrisa</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Armonización estética personalizada según tus facciones únicas.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">dentistry</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4">Endodoncia</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Tratamientos de conducto indoloros para salvar tus piezas naturales.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">settings_input_component</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4">Implantes</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Restauración permanente de piezas perdidas con titanio de alta gama.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">layers</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4">Prótesis</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Soluciones removibles o fijas con acabado natural y funcional.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-primary-container/20 transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl group-hover:text-white">emergency</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-4 text-error">Urgencias</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Atención prioritaria para dolor agudo o fracturas dentales.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">person</span>
+<h4 class="font-bold text-sm uppercase tracking-wider mb-2">Personalizada</h4>
+<p class="text-xs text-on-surface-variant">Trato humano y cálido en cada visita.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">biotech</span>
+<h4 class="font-bold text-sm uppercase tracking-wider mb-2">Diagnóstico</h4>
+<p class="text-xs text-on-surface-variant">Precisión con tecnología digital.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">diamond</span>
+<h4 class="font-bold text-sm uppercase tracking-wider mb-2">Calidad</h4>
+<p class="text-xs text-on-surface-variant">Materiales certificados internacionalmente.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">location_on</span>
+<h4 class="font-bold text-sm uppercase tracking-wider mb-2">Ubicación</h4>
+<p class="text-xs text-on-surface-variant">Fácil acceso en el corazón de Soacha.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">chat_bubble</span>
+<h4 class="font-bold text-sm uppercase tracking-wider mb-2">Respuesta</h4>
+<p class="text-xs text-on-surface-variant">Atención inmediata vía WhatsApp.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Us -->
+<section class="py-32 relative overflow-hidden" id="about">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1 relative">
+<div class="aspect-square bg-tertiary-fixed rounded-xl overflow-hidden clinical-shadow">
+<img alt="Doctora sonriendo" class="w-full h-full object-cover" data-alt="Female professional dentist smiling in her clinic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4tg-KI3tWydVAvKq-iE345-ZgvQECnD2DqkPZf_q7dPmIORwXmWfURc-D7K3jcB6UnS0Q_OrwOyKbpnofKwdxXUABxxaVVxA0jzh3pUVJoqFcBbcbpBax7L9czGDtjPuKh5Cabgsz6dhUToIiH8071pUaEu8Ig6ulx6S9ZTRCgsRyFOD4Mzs-YQGvB-PF-6g2VCSjsvzZj9FHkwTNapAYb-n512HqSHLYUJu4snGvz4U2sIsJgnAoTimtBtR_-iDWqP85BmRAaBQ"/>
+</div>
+<div class="absolute -top-10 -right-10 w-48 h-48 bg-primary-container rounded-full blur-[100px] opacity-20"></div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="font-headline text-4xl font-extrabold text-on-surface mb-8">Nuestra Filosofía: El Santuario Clínico</h2>
+<div class="space-y-6 text-on-surface-variant leading-relaxed text-lg">
+<p>En PARDENT, no solo tratamos dientes; cuidamos personas. Nuestra filosofía se basa en crear un espacio de calma donde la ansiedad dental desaparece.</p>
+<p>Creemos que la salud oral es la base del bienestar integral. Por eso, combinamos años de experiencia clínica con las últimas innovaciones estéticas para ofrecer resultados que no solo se ven bien, sino que duran toda la vida.</p>
+</div>
+<div class="mt-12 flex items-center gap-4">
+<div class="w-16 h-1 w-16 bg-primary rounded-full"></div>
+<p class="font-headline font-bold text-blue-900 italic text-xl">Dra. Diana Pardo, Fundadora</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface-container" id="reviews">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="font-headline text-4xl font-extrabold text-on-surface mb-16 text-center">Lo que dicen nuestros pacientes</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Review Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl clinical-shadow border border-white/50">
+<div class="flex text-amber-400 mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-sm text-on-surface-variant italic mb-6">"Excelente atención, el consultorio es muy moderno y los doctores explican todo con detalle."</p>
+<p class="font-bold text-on-surface">Carlos Mendoza</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl clinical-shadow border border-white/50">
+<div class="flex text-amber-400 mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-sm text-on-surface-variant italic mb-6">"Me hice el diseño de sonrisa y el cambio fue increíble. Me siento con mucha más confianza."</p>
+<p class="font-bold text-on-surface">Andrea Torres</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl clinical-shadow border border-white/50">
+<div class="flex text-amber-400 mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-sm text-on-surface-variant italic mb-6">"Atención rápida en una urgencia que tuve. Muy profesionales y el dolor desapareció."</p>
+<p class="font-bold text-on-surface">Luis Rodríguez</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl clinical-shadow border border-white/50">
+<div class="flex text-amber-400 mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-sm text-on-surface-variant italic mb-6">"El mejor odontólogo de Soacha sin duda. Los materiales se notan de excelente calidad."</p>
+<p class="font-bold text-on-surface">Marta Gómez</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Section -->
+<section class="py-24 relative overflow-hidden" id="booking">
+<div class="max-w-4xl mx-auto px-8">
+<div class="bg-white rounded-xl clinical-shadow overflow-hidden grid grid-cols-1 md:grid-cols-2">
+<div class="p-12">
+<h2 class="font-headline text-3xl font-extrabold text-on-surface mb-6">Agenda tu Consulta</h2>
+<form class="space-y-4">
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-2">Nombre Completo</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 transition-all py-3 px-4" placeholder="Ej. Juan Pérez" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-2">Teléfono</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 transition-all py-3 px-4" placeholder="300 123 4567" type="tel"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-2">Servicio</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 transition-all py-3 px-4 text-sm">
+<option>Limpieza</option>
+<option>Ortodoncia</option>
+<option>Diseño de sonrisa</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-2">Fecha</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 transition-all py-3 px-4 text-sm" type="date"/>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-bold py-4 rounded-xl mt-4 scale-95 active:scale-90 transition-transform" type="submit">Agendar ahora</button>
+</form>
+</div>
+<div class="hidden md:block bg-primary p-12 text-white relative">
+<div class="relative z-10">
+<h3 class="font-headline text-2xl font-bold mb-6">¿Tienes dudas?</h3>
+<p class="mb-8 opacity-90">Nuestro equipo está listo para asesorarte sobre el mejor tratamiento para ti.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined">call</span>
+<span>(601) 765 4321</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined">mail</span>
+<span>contacto@pardent.com</span>
+</div>
+</div>
+</div>
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-container opacity-90"></div>
+<div class="absolute -bottom-20 -right-20 w-64 h-64 bg-white opacity-10 rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="rounded-xl overflow-hidden clinical-shadow h-[450px] relative bg-surface-container-high flex items-center justify-center">
+<img alt="Mapa Soacha" class="w-full h-full object-cover opacity-50 grayscale contrast-125" data-alt="Stylized blue medical themed map of Soacha city" data-location="Soacha" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaBBIBBs1hPASszHO4QTqPMm5pxdXxlAd5mPA6OQ74XVdwkZTQt4GYJksLGXimGXkGKvFFmUrGAJtEZjW4CwpoFzV_I6FwFRiXIBxuoxJawQt3rL-H_76YfAEBT2aiPNXEjAH2n51FMsnY5MyUH3X8xsJ-L6qL65RO6h_T27iXcGIUwCv3EJsf1umYK7kAiUmNrjFv_Wgna3D_MC7hd24H-tLnozItlgGFTcfLZkmTIk9bxEnvZk33v_IEC58-fmLV44PqI9ESKbs"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+<div class="absolute bottom-10 left-10 bg-white/90 backdrop-blur-md p-8 rounded-xl clinical-shadow max-w-sm">
+<h3 class="font-headline font-extrabold text-blue-900 text-xl mb-4">Nuestra Ubicación</h3>
+<p class="text-on-surface mb-2 font-medium">Carrera 7 # 12 - 45, Edificio Clínica Central</p>
+<p class="text-on-surface-variant text-sm mb-6">Soacha, Cundinamarca - Centro</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:underline" href="#">
+                            Ver en Google Maps <span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full pt-16 pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-7xl mx-auto font-['Manrope'] text-sm leading-relaxed">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-bold text-blue-900 dark:text-blue-200 mb-6 font-headline">PARDENT</div>
+<p class="text-slate-500 mb-6">Expertos en odontología avanzada en Soacha, comprometidos con tu bienestar y seguridad.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-primary-container hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-bold text-blue-700 mb-6 uppercase tracking-widest text-xs">Contacto</h5>
+<ul class="space-y-4 text-slate-500">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">phone</span> +57 300 123 4567</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">schedule</span> Lun - Sáb: 8am - 7pm</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">location_on</span> Soacha Centro</li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-blue-700 mb-6 uppercase tracking-widest text-xs">Enlaces</h5>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:underline decoration-blue-500/30" href="#">Contact Us</a></li>
+<li><a class="hover:underline decoration-blue-500/30" href="#">Operating Hours</a></li>
+<li><a class="hover:underline decoration-blue-500/30" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-blue-700 mb-6 uppercase tracking-widest text-xs">Boletín</h5>
+<p class="text-slate-500 mb-4">Recibe tips de salud oral.</p>
+<div class="flex">
+<input class="bg-white border-none rounded-l-lg py-2 px-4 w-full text-xs" placeholder="Tu correo" type="email"/>
+<button class="bg-primary text-white px-4 rounded-r-lg"><span class="material-symbols-outlined">send</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-slate-200 text-center text-slate-400 text-xs">
+            © 2024 PARDENT Consultorio Odontológico. All rights reserved.
+        </div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl z-50 hover:scale-110 transition-transform" href="https://wa.me/573000000000?text=Hola%20PARDENT,%20me%20gustaría%20agendar%20una%20cita.">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+</svg>
+</a>
+</body></html>
